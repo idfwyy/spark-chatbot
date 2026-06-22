@@ -20,7 +20,7 @@ The app uses Google's Gemini model via API, with a system prompt that defines Sp
 
 ## Run locally
 ```bash
-git clone https://github.com/idfwyy/.git
+git clone https://github.com/idfwyy/spark-chatbot.git
 cd [repo-name]
 pip install -r requirements.txt
 # Add your Gemini API key to a .env file: GEMINI_API_KEY=your_key
