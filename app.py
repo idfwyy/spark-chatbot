@@ -7,6 +7,9 @@ from google.genai import types
 load_dotenv()
 api_key = os.getenv("GEMINI_API_KEY")
 
+if not api_key:
+    api_key = st.secrets.get("GEMINI_API_KEY")
+
 st.set_page_config(page_title="AI CHATBOT", page_icon="🤖")
 st.title("✨ Spark")
 st.caption("A witty AI assistant powered by Google Gemini")
