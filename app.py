@@ -61,6 +61,13 @@ with st.sidebar:
         """
     )
 
+    st.markdown("---")
+    st.caption(
+        "🔒 Conversations aren't stored and aren't visible to other users. "
+        "Messages are processed by Google's Gemini API — please avoid sharing "
+        "sensitive personal information."
+    )
+
     if st.button("🗑️ Clear chat"):
         st.session_state.chat = client.chats.create(
             model="gemini-2.5-flash",
