@@ -2,7 +2,7 @@
 
 An interactive AI chatbot with personality, built with Google Gemini and Streamlit. Spark answers questions helpfully — with a bit of wit and charm.
 
-**👉 Live demo:** 
+**👉 Live demo:** https://spark-chatbot.streamlit.app/
 
 ## Features
 - Conversational AI with memory (remembers context within a chat)
