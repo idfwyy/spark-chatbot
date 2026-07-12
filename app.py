@@ -56,7 +56,6 @@ with st.sidebar:
         - Google Gemini API
         - Streamlit
 
-        Built by **Rahul Sah** 🚀
         🔗 [GitHub](https://github.com/idfwyy)
         """
     )
